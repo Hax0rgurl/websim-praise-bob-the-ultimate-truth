@@ -1,0 +1,828 @@
+<html><head><base href="BoBisGOD.com"> 
+<meta charset="UTF-8">
+<title>PRAISE "BOB"! - THE ULTIMATE TRUTH</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+    :root {
+        --neon-green: #0f0;
+        --neon-pink: #ff69b4;
+        --neon-blue: #00ffff;
+    }
+
+    * {
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: #000;
+        background-image:url('background:/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj4KICA8ZmlsdGVyIGlkPSJub2lzZSI+CiAgICA8ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjciIG51bU9jdGF2ZXM9IjIiIHN0aXRjaFRpbGVzPSJzdGl0Y2giLz4KICA8L2ZpbHRlcj4KICA8cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgZmlsdGVyPSJ1cmwoI25vaXNleCkiIG9wYWNpdHk9IjAuMDUiLz4KPC9zdmc+');
+        color: var(--neon-green);
+        font-family: 'VT323', monospace;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+
+    section {
+        min-height: 100vh;
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+    }
+
+    .hero {
+        background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+                    url('https://upload.wikimedia.org/wikipedia/en/9/93/Bobdobbs.png');
+        background-size: cover;
+        background-attachment: fixed;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 8em;
+        margin: 0;
+        text-shadow:  0 0 0px var(--neon-green),
+                      0 0 10px var(--neon-green),
+                      0 0 20px var(--neon-green);
+        animation: flicker 2s infinite alternate;
+    }
+
+    @keyframes flicker {
+        0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+            text-shadow: 0 0 0px var(--neon-green),
+                         0 0 10px var(--neon-green),
+                         0 0 20px var(--neon-green);
+        }
+        20%, 24%, 55% {
+            text-shadow: none;
+        }
+    }
+
+    .floating-pipe {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        pointer-events: none;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-20px) rotate(180deg); }
+        100% { transform: translateY(0px) rotate(360deg); }
+    }
+
+    .slack-container {
+        background: linear-gradient(45deg, #000 25%, #111 25%, #111 50%, #000 50%, #000 75%, #111 75%);
+        background-size: 20px 20px;
+        animation: slideBackground 20s linear infinite;
+        position: relative;
+    }
+
+    @keyframes slideBackground {
+        from { background-position: 0 0; }
+        to { background-position: 100% 100%; }
+    }
+
+    .crazy-background {
+        position: absolute;
+        width: 200%;
+        height: 200%;
+        top: -50%;
+        left: -50%;
+        background: url('https://www.transparenttextures.com/patterns/asfalt-dark.png') repeat;
+        animation: crazyBackground 20s linear infinite;
+        opacity: 0.5;
+        z-index: -1;
+    }
+
+    @keyframes crazyBackground {
+        0% { transform: translateY(-100%) rotate(0deg); }
+        100% { transform: translateY(100%) rotate(360deg); }
+    }
+
+    .prophecy {
+        background: #000;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .matrix-rain {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        pointer-events: none;
+    }
+
+    .quote-container {
+        background: rgba(0,0,0,0.8);
+        padding: 2rem;
+        border: 2px solid var(--neon-green);
+        box-shadow: 0 0 10px var(--neon-green),
+                    0 0 20px var(--neon-green),
+                    0 0 40px var(--neon-green),
+                    0 0 80px var(--neon-green);
+        margin: 2rem auto;
+        max-width: 800px;
+        position: relative;
+        transform: skew(-5deg);
+        transition: box-shadow 0.5s ease;
+    }
+
+    .quote-container:hover {
+        transform: skew(0deg) scale(1.05);
+        box-shadow: 0 0 20px var(--neon-pink),
+                    0 0 40px var(--neon-pink);
+        transition: all 0.3s ease;
+    }
+
+    .bob-button {
+        background: var(--neon-green);
+        color: #000;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1.5em;
+        cursor: pointer;
+        font-family: 'VT323', monospace;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .bob-button:hover {
+        background: var(--neon-pink);
+        transform: scale(1.1);
+    }
+
+    .bob-button::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+        transform: rotate(45deg);
+        animation: shine 3s infinite;
+    }
+
+    @keyframes shine {
+        0% { left: -50%; }
+        100% { left: 150%; }
+    }
+
+    .interactive-bob {
+        width: 300px;
+        height: 300px;
+        margin: 2rem auto;
+        position: relative;
+        cursor: pointer;
+    }
+
+    .smoke-particle {
+        position: absolute;
+        background: rgba(255,255,255,0.2);
+        border-radius: 50%;
+        pointer-events: none;
+    }
+
+    #conspiracy-wall {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        padding: 2rem;
+    }
+
+    .conspiracy-card {
+        background: rgba(0,255,0,0.1);
+        border: 1px solid var(--neon-green);
+        padding: 1rem;
+        transform: rotate(var(--rotation));
+        transition: all 0.3s ease;
+        box-shadow: 0 0 10px var(--neon-green),
+                    0 0 20px var(--neon-green),
+                    0 0 40px var(--neon-green),
+                    0 0 80px var(--neon-green);
+    }
+
+    .conspiracy-card:hover {
+        transform: scale(1.1) rotate(0deg);
+        background: rgba(0,255,0,0.2);
+        z-index: 1;
+        box-shadow: 0 0 20px var(--neon-pink),
+                    0 0 40px var(--neon-pink);
+    }
+
+    .artifact-card {
+        background: rgba(0,255,0,0.1);
+        border: 2px solid var(--neon-green);
+        padding: 20px;
+        text-align: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 0 10px var(--neon-green),
+                    0 0 20px var(--neon-green),
+                    0 0 40px var(--neon-green),
+                    0 0 80px var(--neon-green);
+    }
+
+    .artifact-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px var(--neon-pink),
+                    0 0 40px var(--neon-pink);
+    }
+
+    .exercise-card {
+        background: rgba(255,105,180,0.1);
+        border: 2px solid var(--neon-pink);
+        padding: 20px;
+        text-align: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 0 10px var(--neon-pink),
+                    0 0 20px var(--neon-pink),
+                    0 0 40px var(--neon-pink),
+                    0 0 80px var(--neon-pink);
+    }
+
+    .exercise-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 0 20px var(--neon-pink),
+                    0 0 40px var(--neon-pink);
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+
+    .timeline-event {
+        position: relative;
+        margin: 40px 0;
+        width: 50%;
+        padding: 20px;
+    }
+
+    .timeline-event:nth-child(odd) {
+        left: 0;
+        padding-right: 40px;
+    }
+
+    .timeline-event:nth-child(even) {
+        left: 50%;
+        padding-left: 40px;
+    }
+
+    .timeline-event::before {
+        content: '';
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background: var(--neon-green);
+        border-radius: 50%;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .timeline-event:nth-child(odd)::before {
+        right: -12px;
+    }
+
+    .timeline-event:nth-child(even)::before {
+        left: -12px;
+    }
+</style>
+</head>
+<body>
+    <section class="hero">
+    <div class="background" style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('https://file.garden/ZqqXWKhJuCvIIv8E/NOISE.gif');
+        background-size: cover;
+        opacity: 0.9;
+        z-index: 1;
+    "></div>
+    <div class="content" style="
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 2rem;
+    ">
+        <h1>"BOB" IS ALL</h1>
+        <svg class="interactive-bob" viewBox="0 0 100 100" onclick="smokePipe()">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--neon-green)" stroke-width="2"></circle>
+            <path d="M30 40 Q20 40 70 40" fill="none" stroke="var(--neon-green)" stroke-width="2"></path>
+            <circle cx="50" cy="50" r="10" fill="var(--neon-green)"></circle>
+        </svg>
+        <div class="slack-warning" style="font-size: 2em; color: var(--neon-pink);">
+            ⚠️ WARNING: EXCESSIVE SLACK DETECTED ⚠️
+        </div>
+    </div>
+    
+    <div class="scroll-indicator" style="
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        animation: bounce 2s infinite;
+        z-index: 2;
+    ">
+        <div style="color: var(--neon-blue); font-size: 1.2em; margin-bottom: 10px;">
+            MORE SACRED KNOWLEDGE BELOW
+        </div>
+        <svg width="40" height="40" viewBox="0 0 24 24" style="fill: var(--neon-blue);">
+            <path d="M7 10l5 5 5-5z"></path>
+        </svg>
+    </div>
+
+    <div class="easter-egg-hint" style="
+        position: absolute;
+        bottom: 10px;
+        right: 20px;
+        font-size: 0.8em;
+        color: var(--neon-pink);
+        opacity: 0.7;
+        transform: rotate(-5deg);
+        z-index: 2;
+    ">
+        <div>↑↑↓↓←→←→BA</div>
+        <div style="font-size: 0.9em; margin-top: 5px;">ancient wisdom lies within...</div>
+    </div>
+</section>
+
+    <section class="slack-container">
+        <div class="crazy-background"></div>
+        <div class="quote-container">
+            <h2>THE SACRED TEACHINGS OF "BOB"</h2>
+            <p>
+                Through the divine intervention of J.R. "Bob" Dobbs, we have learned that the world is controlled by a Conspiracy of Normalcy. But fear not! For "Bob" has blessed us with the gift of SLACK!
+            </p>
+            <button class="bob-button" onclick="revealTruth()">RECEIVE SACRED KNOWLEDGE</button>
+        </div>
+    </section>
+
+    <section class="prophecy">
+    <div class="matrix-container">
+        <canvas class="matrix-rain" style="width: 100%; height: 100%; position: absolute; top: 0; left: 0;"></canvas>
+    </div>
+    <div class="prophecy-content">
+        <div class="prophecy-text">
+            <h2 contenteditable="true" spellcheck="false">THE PROPHECY OF X-DAY</h2>
+            <p contenteditable="true" spellcheck="false">
+                When the smoke clears and the SubGenii ascend, only those with sufficient SLACK will be saved. The Conspiracy's grip shall be broken, and "Bob" shall lead us to salvation (or triple your money back)!
+            </p>
+        </div>
+        <button class="bob-button prophecy-button">FULFILL PROPHECY</button>
+    </div>
+</section>
+
+    <section>
+    <h2>THE CONSPIRACY WALL</h2>
+    
+    <div class="truth-seeker-section" style="margin: 40px 0; text-align: center;">
+        <img src="https://upload.wikimedia.org/wikipedia/en/a/a3/Bobdobbs.png" alt="J.R. 'Bob' Dobbs iconic smoking pipe portrait, high contrast retro illustration" width="200" height="200" style="border: 3px solid var(--neon-green); border-radius: 50%; animation: pulse 2s infinite;">
+        <h3 style="color: var(--neon-pink); margin-top: 20px;">BECOME A TRUTH SEEKER</h3>
+        <div class="slack-meter" style="width: 300px; height: 30px; background: rgba(0,255,0,0.1); margin: 20px auto; border: 2px solid var(--neon-green); position: relative;">
+            <div class="slack-fill" style="width: 0%; height: 100%; background: var(--neon-green); transition: width 0.5s ease;"></div>
+            <span style="position: absolute; width: 100%; text-align: center; line-height: 30px;">SLACK LEVEL: <span class="slack-percentage">0</span>%</span>
+        </div>
+        <button class="bob-button" onclick="increaseSlack()">ABSORB MORE SLACK</button>
+    </div>
+
+    <div class="timeline-section" style="margin: 60px 0;">
+        <h3 style="color: var(--neon-blue); text-align: center;">THE SACRED TIMELINE OF "BOB"</h3>
+        <div class="timeline" style="position: relative; max-width: 1200px; margin: 40px auto; padding: 20px;">
+            <div class="timeline-line" style="position: absolute; top: 0; left: 50%; width: 4px; height: 100%; background: var(--neon-green);"></div>
+            <div class="timeline-events" style="position: relative;"></div>
+        </div>
+    </div>
+
+    <div class="interactive-gallery" style="margin: 60px 0;">
+        <h3 style="color: var(--neon-pink); text-align: center;">ARTIFACTS OF THE SUBGENIUS</h3>
+        <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px;">
+        </div>
+    </div>
+
+    <div class="quote-container revelation-box" style="margin: 40px auto;">
+        <h3 style="color: var(--neon-blue);">UNDERSTANDING THE CONSPIRACY</h3>
+        <div class="revelation-text" style="font-size: 1.2em; margin: 20px 0;"></div>
+        <button class="bob-button" onclick="generateRevelation()">RECEIVE NEW REVELATION</button>
+    </div>
+
+    <div id="conspiracy-wall"></div>
+    
+    <div class="slack-exercises" style="margin: 60px 0;">
+        <h3 style="color: var(--neon-pink); text-align: center;">DAILY SLACK EXERCISES</h3>
+        <div class="exercise-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px;">
+    <!-- Original 4 exercises plus 2 new ones -->
+    <div class="exercise-card">
+        <h4 style="color: var(--neon-pink);">Pipe Meditation</h4>
+        <p>Clear your mind of false consciousness</p>
+        <button class="bob-button" onclick="practiceExercise('Pipe Meditation')">PRACTICE</button>
+    </div>
+    <div class="exercise-card">
+        <h4 style="color: var(--neon-pink);">Slack Cultivation</h4>
+        <p>Practice the art of doing nothing</p>
+        <button class="bob-button" onclick="practiceExercise('Slack Cultivation')">PRACTICE</button>
+    </div>
+    <div class="exercise-card">
+        <h4 style="color: var(--neon-pink);">Pink Resistance</h4>
+        <p>Reject the normal</p>
+        <button class="bob-button" onclick="practiceExercise('Pink Resistance')">PRACTICE</button>
+    </div>
+    <div class="exercise-card">
+        <h4 style="color: var(--neon-pink);">Truth Seeking</h4>
+        <p>Question everything, especially this</p>
+        <button class="bob-button" onclick="practiceExercise('Truth Seeking')">PRACTICE</button>
+    </div>
+    <!-- New exercises -->
+    <div class="exercise-card">
+        <h4 style="color: var(--neon-pink);">Reality Deconstruction</h4>
+        <p>Systematically dismantle your preconceptions of normalcy</p>
+        <button class="bob-button" onclick="practiceExercise('Reality Deconstruction')">PRACTICE</button>
+    </div>
+    <div class="exercise-card">
+        <h4 style="color: var(--neon-pink);">Time Dilation</h4>
+        <p>Bend the fabric of perceived time through advanced slack techniques</p>
+        <button class="bob-button" onclick="practiceExercise('Time Dilation')">PRACTICE</button>
+    </div>
+</div>
+    </div>
+
+    <script>
+        // Slack Meter
+        let slackLevel = 0;
+        function increaseSlack() {
+            if (slackLevel < 100) {
+                slackLevel += Math.floor(Math.random() * 10) + 1;
+                if (slackLevel > 100) slackLevel = 100;
+                document.querySelector('.slack-fill').style.width = slackLevel + '%';
+                document.querySelector('.slack-percentage').textContent = slackLevel;
+                
+                // Random chance to trigger destruction
+                if (Math.random() < 0.2) { // 20% chance
+                    destroyPage();
+                }
+                
+                if (slackLevel === 100) {
+                    document.body.style.animation = 'rainbow-cycle 2s linear infinite';
+                    setTimeout(() => {
+                        document.body.style.animation = '';
+                    }, 3000);
+                }
+            }
+        }
+
+        // Page Destruction Effect
+        function destroyPage() {
+            const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            const oscillator = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+            
+            oscillator.type = 'square';
+            oscillator.frequency.setValueAtTime(440, audioCtx.currentTime);
+            gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+            
+            oscillator.start();
+            oscillator.stop(audioCtx.currentTime + 0.5);
+            
+            document.body.classList.add('page-destruction');
+            
+            // Create random floating elements
+            for(let i = 0; i < 20; i++) {
+                const elem = document.createElement('div');
+                elem.style.position = 'fixed';
+                elem.style.left = Math.random() * window.innerWidth + 'px';
+                elem.style.top = Math.random() * window.innerHeight + 'px';
+                elem.style.transform = `rotate(${Math.random() * 360}deg)`;
+                elem.style.color = 'var(--neon-green)';
+                elem.style.fontSize = '2em';
+                elem.style.pointerEvents = 'none';
+                elem.style.zIndex = '1001';
+                elem.textContent = Math.random() < 0.5 ? '"BOB"' : 'SLACK!';
+                document.body.appendChild(elem);
+                
+                // Animate the element
+                elem.animate([
+                    { transform: 'translate(0, 0) rotate(0deg)' },
+                    { transform: `translate(${Math.random() * 200 - 100}px, ${Math.random() * 200 - 100}px) rotate(${Math.random() * 720}deg)` }
+                ], {
+                    duration: 2000,
+                    easing: 'ease-in'
+                }).onfinish = () => elem.remove();
+            }
+            
+            // Reset after 2 seconds
+            setTimeout(() => {
+                document.body.classList.remove('page-destruction');
+            }, 2000);
+        }
+
+        // Timeline Events
+        const timelineEvents = [
+            { year: "1956", event: "\"Bob\" receives first vision through television static" },
+            { year: "1963", event: "The Conspiracy attempts to silence \"Bob\"" },
+            { year: "1979", event: "SubGenius Foundation established" },
+            { year: "1980", event: "First Pamphlet Published" },
+            { year: "1998", event: "X-Day Drilling Begins" },
+            { year: "2023", event: "The Great Slack Awakening" }
+        ];
+
+        const timelineContainer = document.querySelector('.timeline-events');
+        timelineEvents.forEach(event => {
+            const eventDiv = document.createElement('div');
+            eventDiv.className = 'timeline-event';
+            eventDiv.innerHTML = `
+                <h4 style="color: var(--neon-green);">${event.year}</h4>
+                <p>${event.event}</p>
+            `;
+            timelineContainer.appendChild(eventDiv);
+        });
+
+        // Artifact Gallery
+        const artifacts = [
+            { name: "The Sacred Pipe", description: "Channel of divine inspiration" },
+            { name: "Book of the SubGenius", description: "The original testament" },
+            { name: "X-Day Calendar", description: "Countdown to salvation" },
+            { name: "Dobbshead", description: "Symbol of enlightenment" }
+        ];
+
+        const galleryGrid = document.querySelector('.gallery-grid');
+        artifacts.forEach(artifact => {
+            const card = document.createElement('div');
+            card.className = 'artifact-card';
+            card.innerHTML = `
+                <h4 style="color: var(--neon-green);">${artifact.name}</h4>
+                <p>${artifact.description}</p>
+                <button class="bob-button" onclick="examineArtifact('${artifact.name}')">EXAMINE</button>
+            `;
+            galleryGrid.appendChild(card);
+        });
+
+        // Slack Exercises
+        const exercises = [
+            { name: "Pipe Meditation", description: "Clear your mind of false consciousness" },
+            { name: "Slack Cultivation", description: "Practice the art of doing nothing" },
+            { name: "Pink Resistance", description: "Reject the normal" },
+            { name: "Truth Seeking", description: "Question everything, especially this" }
+        ];
+
+        const exerciseGrid = document.querySelector('.exercise-grid');
+        exercises.forEach(exercise => {
+            const card = document.createElement('div');
+            card.className = 'exercise-card';
+            card.innerHTML = `
+                <h4 style="color: var(--neon-pink);">${exercise.name}</h4>
+                <p>${exercise.description}</p>
+                <button class="bob-button" onclick="practiceExercise('${exercise.name}')">PRACTICE</button>
+            `;
+            exerciseGrid.appendChild(card);
+        });
+
+        // Random Revelations
+        const revelations = [
+            "The pipe smoke contains the secrets of the universe!",
+            "Your television is watching you back!",
+            "Time is not linear, it's more like a mobius strip covered in pipe tobacco!",
+            "The Conspiracy is allergic to Slack!",
+            "Your third eye needs glasses!"
+        ];
+
+        function generateRevelation() {
+            const revelationText = document.querySelector('.revelation-text');
+            const randomRevelation = revelations[Math.floor(Math.random() * revelations.length)];
+            revelationText.style.opacity = 0;
+            setTimeout(() => {
+                revelationText.textContent = randomRevelation;
+                revelationText.style.opacity = 1;
+            }, 300);
+        }
+
+        function examineArtifact(name) {
+            const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            const oscillator = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+            
+            oscillator.type = 'sine';
+            oscillator.frequency.setValueAtTime(880, audioCtx.currentTime);
+            gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+            
+            oscillator.start();
+            oscillator.stop(audioCtx.currentTime + 0.2);
+            
+            alert(`You are now examining the ${name}. Your SLACK increases!`);
+            increaseSlack();
+        }
+
+        function practiceExercise(name) {
+            const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            const oscillator = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+            
+            oscillator.type = 'sine';
+            oscillator.frequency.setValueAtTime(660, audioCtx.currentTime);
+            gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+            
+            oscillator.start();
+            oscillator.stop(audioCtx.currentTime + 0.2);
+            
+            alert(`You are now practicing ${name}. Feel the SLACK flow through you!`);
+            increaseSlack();
+        }
+
+        // Konami Code
+        const konamiCode = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+        let konamiIndex = 0;
+
+        document.addEventListener('keydown', (e) => {
+            if(e.key === konamiCode[konamiIndex]) {
+                konamiIndex++;
+                if(konamiIndex === konamiCode.length) {
+                    document.body.style.animation = 'rainbow-cycle 2s linear infinite';
+                    
+                    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                    const oscillator = audioCtx.createOscillator();
+                    const gainNode = audioCtx.createGain();
+                    
+                    oscillator.connect(gainNode);
+                    gainNode.connect(audioCtx.destination);
+                    
+                    oscillator.type = 'sine';
+                    oscillator.frequency.setValueAtTime(1100, audioCtx.currentTime);
+                    gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+                    
+                    oscillator.start();
+                    oscillator.stop(audioCtx.currentTime + 0.3);
+                    
+                    setTimeout(() => {
+                        document.body.style.animation = '';
+                    }, 5000);
+                    konamiIndex = 0;
+                }
+            } else {
+                konamiIndex = 0;
+            }
+        });
+    </script>
+</section>
+
+<script>
+// Matrix Rain Effect
+const canvas = document.querySelector('.matrix-rain');
+const ctx = canvas.getContext('2d');
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const katakana = 'アァカサタナハマヤャラワガザダバパイィキシチニヒミリヰギジヂビピウゥクスツヌフムユュルグズブヅプエェケセテネヘメレヱゲゼデベペオォコソトノホモヨョロヲゴゾドボポヴッン';
+const latin = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const nums = '0123456789';
+const alphabet = katakana + latin + nums;
+
+const fontSize = 16;
+const columns = canvas.width/fontSize;
+
+const rainDrops = Array(Math.floor(columns)).fill(1);
+
+function drawMatrix() {
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    
+    ctx.fillStyle = '#0F0';
+    ctx.font = fontSize + 'px monospace';
+
+    for(let i = 0; i < rainDrops.length; i++) {
+        const text = alphabet.charAt(Math.floor(Math.random() * alphabet.length));
+        ctx.fillText(text, i*fontSize, rainDrops[i]*fontSize);
+        
+        if(rainDrops[i]*fontSize > canvas.height && Math.random() > 0.975){
+            rainDrops[i] = 0;
+        }
+        rainDrops[i]++;
+    }
+}
+
+setInterval(drawMatrix, 30);
+
+// Pipe Smoking Effect
+function smokePipe() {
+    const bob = document.querySelector('.interactive-bob');
+    const rect = bob.getBoundingClientRect();
+    
+    for(let i = 0; i < 10; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'smoke-particle';
+        document.body.appendChild(particle);
+        
+        const size = Math.random() * 20 + 5;
+        particle.style.width = size + 'px';
+        particle.style.height = size + 'px';
+        
+        const startX = rect.x + rect.width * 0.7;
+        const startY = rect.y + rect.height * 0.6;
+        
+        particle.style.left = startX + 'px';
+        particle.style.top = startY + 'px';
+        
+        const destinationX = startX + (Math.random() - 0.5) * 200;
+        const destinationY = startY - Math.random() * 200;
+        
+        const animation = particle.animate([
+            { transform: 'translate(0, 0) scale(1)', opacity: 1 },
+            { transform: `translate(${destinationX - startX}px, ${destinationY - startY}px) scale(2)`, opacity: 0 }
+        ], {
+            duration: 2000,
+            easing: 'ease-out'
+        });
+        
+        animation.onfinish = () => particle.remove();
+    }
+}
+
+// Conspiracy Wall Generation
+const conspiracies = [
+    "The Conspiracy of Normalcy",
+    "Pink Boys Control Matrix",
+    "X-Day Approaches",
+    "Slack is the Answer",
+    "Time Cube Reality",
+    "The Invisible Hand of \"Bob\"",
+    "SubGenius Liberation",
+    "Eternal Salvation",
+    "The False Reality",
+    "Pipeline to Freedom"
+];
+
+const wall = document.getElementById('conspiracy-wall');
+conspiracies.forEach(text => {
+    const card = document.createElement('div');
+    card.className = 'conspiracy-card';
+    card.style.setProperty('--rotation', `${(Math.random() - 0.5) * 10}deg`);
+    card.innerHTML = text;
+    wall.appendChild(card);
+});
+
+// Wisdom Revelation
+const wisdom = [
+    "The world ends tomorrow and you MAY DIE!",
+    "Pull the wool over your own eyes!",
+    "You'll PAY to know what you REALLY think!",
+    "Act like a dumbass and they'll treat you as an equal.",
+    "SLACK is the ANSWER... what was the QUESTION?",
+    "The SubGenius MUST have SLACK!"
+];
+
+function revealTruth() {
+    const text = wisdom[Math.floor(Math.random() * wisdom.length)];
+    
+    const revelation = document.createElement('div');
+    revelation.style.position = 'fixed';
+    revelation.style.top = '50%';
+    revelation.style.left = '50%';
+    revelation.style.transform = 'translate(-50%, -50%)';
+    revelation.style.fontSize = '2em';
+    revelation.style.color = 'var(--neon-pink)';
+    revelation.style.textAlign = 'center';
+    revelation.style.background = 'rgba(0,0,0,0.9)';
+    revelation.style.padding = '2rem';
+    revelation.style.border = '2px solid var(--neon-pink)';
+    revelation.style.zIndex = '1000';
+    revelation.innerHTML = text;
+    
+    document.body.appendChild(revelation);
+    
+    setTimeout(() => {
+        revelation.style.transition = 'all 0.5s ease';
+        revelation.style.opacity = '0';
+        revelation.style.transform = 'translate(-50%, -50%) scale(1.5)';
+        setTimeout(() => revelation.remove(), 500);
+    }, 2000);
+}
+</script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
